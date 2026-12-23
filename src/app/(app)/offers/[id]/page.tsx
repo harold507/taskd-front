@@ -61,7 +61,7 @@ function OfferDetailsContent() {
 
         <main className="flex flex-1 items-center justify-center px-6">
           <p className="text-sm text-[#777777]">
-            Cette offre n'existe pas.
+            Cette offre n&apos;existe pas.
           </p>
         </main>
 

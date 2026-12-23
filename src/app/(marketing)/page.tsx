@@ -315,7 +315,7 @@ export default function HomePage() {
               <div>
                 <h3 className="font-bold text-gray-900">Ella TOKO</h3>
                 <p className="text-xs text-gray-600">
-                  Gestionnaire d'entreprises
+                  Gestionnaire d&apos;entreprises
                 </p>
                 <p className="mt-3 text-xs leading-relaxed text-gray-600">
                   Lorem ipsum dolor sit amet, consectetur adipisicing elit.

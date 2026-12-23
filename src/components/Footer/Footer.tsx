@@ -69,9 +69,9 @@ export default function Footer() {
             <h3 className="mb-5 text-sm font-bold">Termes</h3>
             <ul className="space-y-3 text-xs text-gray-300">
               <li><Link href="/confidentialite">Confidentialité et sécurité</Link></li>
-              <li><Link href="/conditions">Conditions d'utilisations</Link></li>
+              <li><Link href="/conditions">Conditions d&apos;utilisation</Link></li>
               <li><Link href="/informations">Informations supplémentaires</Link></li>
-              <li><Link href="/devis">Devis d'échange</Link></li>
+              <li><Link href="/devis">Devis d&apos;échange</Link></li>
             </ul>
           </div>
 

@@ -41,12 +41,12 @@ export default function OffersClient({
             Ajoutez encore plus d’offres et optimisez vos projets
           </h1>
 
-          <a
+          <Link
             href="/offers/new"
             className="flex h-[35px] w-[152px] shrink-0 items-center justify-center rounded-[5px] bg-[#0798DC] text-[11px] font-medium text-white transition hover:bg-[#0785C1]"
           >
             Poster une offre
-          </a>
+          </Link> 
         </div>
 
         <div className="mb-[41px]">

@@ -49,7 +49,7 @@ export default function Navbar() {
             href="/register"
             className="rounded-md border border-gray-300 px-4 py-2 text-xs font-medium text-gray-800 transition hover:bg-gray-100"
           >
-            S'inscrire
+            S&apos;inscrire
           </Link>
 
           <Link

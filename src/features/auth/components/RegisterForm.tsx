@@ -107,7 +107,7 @@ export function RegisterForm() {
 
           <div className="mt-4">
             <Button type="submit" isLoading={isPending}>
-              S'inscrire
+              S&apos;inscrire
             </Button>
           </div>
 
